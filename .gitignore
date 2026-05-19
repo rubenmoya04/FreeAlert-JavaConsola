@@ -1,0 +1,24 @@
+# Compilados de Java
+*.class
+out/
+target/
+build/
+bin/
+
+# Dependencias
+*.jar
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+.metadata/
+
+# Sistema
+.DS_Store
+Thumbs.db
